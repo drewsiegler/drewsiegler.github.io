@@ -31,11 +31,14 @@ article svg{width:40px;height:40px}
 #contact a,footer a{text-decoration-color:#617382}
 #contact a:hover,footer a:hover{color:white;text-decoration-color:var(--mint)}
 :focus-visible{outline:3px solid #c6acff;outline-offset:5px}
+[data-snow]{position:relative}
+.snow{position:absolute;left:-6px;top:-14px;height:28px;touch-action:none;cursor:crosshair}
+#flakes{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
 @media(max-width:920px){.btn{padding:11px 16px;font-size:14px}}
 @media(max-width:760px){header{height:68px}nav{font-size:14px}h1{font-size:13.4vw}.row{padding:42px 0}article svg{width:30px;height:30px}.btn{padding:11px 3.7vw;font-size:clamp(13px,3.5vw,15px)}}
 </style></head><body>
-<header><a class="logo" href="#home" aria-label="Drew Siegler home"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#5ae1cf" d="M0 0h20v20A20 20 0 0 1 0 0"/><circle cx="30" cy="10" r="10" fill="#ff5235"/><path fill="#987afa" d="M0 40a20 20 0 0 1 20-20v20Z"/><path fill="#0abe83" d="M20 20h20a20 20 0 0 1-20 20"/></svg><span>Drew Siegler</span></a><nav><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
-<main><section id="home"><div><h1>Drew Siegler<span>.</span></h1>
+<header data-snow><a class="logo" href="#home" aria-label="Drew Siegler home"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#5ae1cf" d="M0 0h20v20A20 20 0 0 1 0 0"/><circle cx="30" cy="10" r="10" fill="#ff5235"/><path fill="#987afa" d="M0 40a20 20 0 0 1 20-20v20Z"/><path fill="#0abe83" d="M20 20h20a20 20 0 0 1-20 20"/></svg><span>Drew Siegler</span></a><nav><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<main><section id="home" data-snow><div><h1>Drew Siegler<span>.</span></h1>
 <p class="bio">Community organizer, non-traditional college student, social justice advocate.</p>
 <div class="actions"><a class="btn primary" href="#projects">View projects</a><a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1Ks5oCKhv8R5W56sSfphsfr2Bke5VLhx3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>Download résumé</a></div></div>
 <svg class="art" viewBox="0 0 600 500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -59,14 +62,172 @@ article svg{width:40px;height:40px}
 <path fill="#ff5132" d="M400 500a100 100 0 0 1 200 0Z"/>
 <path fill="#103943" d="M300 500a100 100 0 0 1 100-100v100Z"/>
 <rect width="600" height="500" filter="url(#grain)" opacity=".14" style="mix-blend-mode:soft-light"/></svg></section>
-<section class="row" id="about"><h2>About</h2><p>I’m a non-traditional college student and community organizer working toward racial justice. I draw on my software QA experience to build affordable tools for local organizers.</p></section>
-<section class="row" id="projects"><h2>Projects</h2><div>
-<article><svg viewBox="0 0 50 50" aria-hidden="true"><circle fill="#ff5132" cx="25" cy="25" r="24"/></svg><div><h3>Campaign Leadership &amp; Advocacy</h3><p>Working to build community and construct a multiracial, cross-class movement for racial justice.</p></div></article>
-<article><svg viewBox="0 0 50 50" aria-hidden="true"><path fill="#8865ec" d="M0 0h25v25H0zm25 25h25v25H25z"/></svg><div><h3>Organizing Tech Tools &amp; QA</h3><p>Building free/low-cost tech tools for local organizers using software QA experience to ensure tools work seamlessly for the user.</p></div></article>
-<article><svg viewBox="0 0 50 50" aria-hidden="true"><path fill="#0abe83" d="M0 50V25a25 25 0 0 1 50 0v25Z"/></svg><div><h3>Volunteer Training &amp; Education</h3><p>Trained 100+ student volunteers per quarter and created voter-education materials.</p></div></article></div></section>
-<section class="row" id="contact"><h2>Contact</h2><div><a class="mail" href="mailto:drew.siegler@sjsu.edu">drew.siegler@sjsu.edu</a><div class="links"><a href="https://app.joinhandshake.com/profiles/andrewsiegler">Handshake</a><a href="https://www.linkedin.com/in/drewsiegler">LinkedIn</a><a href="https://github.com/drewsiegler">GitHub</a><a href="https://drive.google.com/file/d/1Ks5oCKhv8R5W56sSfphsfr2Bke5VLhx3/view?usp=share_link">View résumé on Drive</a></div></div></section></main>
-<footer>Drew Siegler<a href="#home">Back to top</a></footer>
+<section class="row" id="about" data-snow><h2>About</h2><p>I’m a non-traditional college student and community organizer working toward racial justice. I draw on my software QA experience to build affordable tools for local organizers.</p></section>
+<section class="row" id="projects" data-snow><h2>Projects</h2><div>
+<article data-snow><svg viewBox="0 0 50 50" aria-hidden="true"><circle fill="#ff5132" cx="25" cy="25" r="24"/></svg><div><h3>Campaign Leadership &amp; Advocacy</h3><p>Working to build community and construct a multiracial, cross-class movement for racial justice.</p></div></article>
+<article data-snow><svg viewBox="0 0 50 50" aria-hidden="true"><path fill="#8865ec" d="M0 0h25v25H0zm25 25h25v25H25z"/></svg><div><h3>Organizing Tech Tools &amp; QA</h3><p>Building free/low-cost tech tools for local organizers using software QA experience to ensure tools work seamlessly for the user.</p></div></article>
+<article data-snow><svg viewBox="0 0 50 50" aria-hidden="true"><path fill="#0abe83" d="M0 50V25a25 25 0 0 1 50 0v25Z"/></svg><div><h3>Volunteer Training &amp; Education</h3><p>Trained 100+ student volunteers per quarter and created voter-education materials.</p></div></article></div></section>
+<section class="row" id="contact" data-snow><h2>Contact</h2><div><a class="mail" href="mailto:drew.siegler@sjsu.edu">drew.siegler@sjsu.edu</a><div class="links"><a href="https://app.joinhandshake.com/profiles/andrewsiegler">Handshake</a><a href="https://www.linkedin.com/in/drewsiegler">LinkedIn</a><a href="https://github.com/drewsiegler">GitHub</a><a href="https://drive.google.com/file/d/1Ks5oCKhv8R5W56sSfphsfr2Bke5VLhx3/view?usp=share_link">View résumé on Drive</a></div></div></section></main>
+<footer data-snow>Drew Siegler<a href="#home">Back to top</a></footer>
+<canvas id="flakes"></canvas>
 <script>
 function update(){document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash===(location.hash||'#home')))}
 onhashchange=update;update()
+</script>
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const COL = 3, BASE = 18, MAX = 14, PAD = 6, H = 28, REGROW = 0.06;
+  const fx = document.getElementById('flakes');
+  const fctx = fx.getContext('2d');
+  const piles = [];
+  let flakes = [];
+
+  function sizeFx() {
+    fx.width = innerWidth * dpr;
+    fx.height = innerHeight * dpr;
+    fctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  sizeFx();
+
+  function layout(p) {
+    p.w = p.sec.offsetWidth + PAD * 2;
+    p.n = Math.ceil(p.w / COL) + 1;
+    p.cv.style.width = p.w + 'px';
+    p.cv.width = Math.round(p.w * dpr);
+    p.cv.height = Math.round(H * dpr);
+    p.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    p.target = new Float32Array(p.n);
+    p.depth = new Float32Array(p.n);
+    for (let i = 0; i < p.n; i++) {
+      p.target[i] = MAX * 0.6 + Math.sin(i * 0.31) * 1.8 + Math.sin(i * 0.87 + 1.3) * 1.2;
+      p.depth[i] = p.target[i];
+    }
+  }
+
+  function colOf(p, cx) {
+    return Math.max(0, Math.min(p.n - 1, Math.floor(cx / COL)));
+  }
+
+  function brush(p, e) {
+    const cx = e.clientX - p.cv.getBoundingClientRect().left;
+    const from = p.lastX ?? cx;
+    p.lastX = cx;
+    const c0 = colOf(p, Math.min(from, cx)), c1 = colOf(p, Math.max(from, cx));
+    for (let c = c0; c <= c1; c++) {
+      for (let k = -3; k <= 3; k++) {
+        const i = c + k;
+        if (i < 0 || i >= p.n) continue;
+        const ceiling = Math.max(0, 1.2 + Math.abs(k) * 2.2);
+        if (p.depth[i] > ceiling) p.depth[i] = ceiling;
+      }
+    }
+  }
+
+  function land(p, sx) {
+    const c = colOf(p, sx + PAD);
+    for (let k = -2; k <= 2; k++) {
+      const i = c + k;
+      if (i < 0 || i >= p.n) continue;
+      p.depth[i] = Math.min(MAX, p.depth[i] + 2.2 - Math.abs(k) * 0.6);
+    }
+  }
+
+  function draw(p) {
+    const { ctx, n, depth, w } = p;
+    ctx.clearRect(0, 0, w, H);
+    ctx.beginPath();
+    ctx.moveTo(0, BASE + 4);
+    ctx.lineTo(0, BASE - depth[0]);
+    for (let i = 1; i < n; i++) {
+      const x0 = (i - 1) * COL, y0 = BASE - depth[i - 1];
+      const x1 = i * COL, y1 = BASE - depth[i];
+      ctx.quadraticCurveTo(x0, y0, (x0 + x1) / 2, (y0 + y1) / 2);
+    }
+    ctx.lineTo((n - 1) * COL, BASE - depth[n - 1]);
+    ctx.lineTo((n - 1) * COL, BASE + 4);
+    ctx.closePath();
+    const g = ctx.createLinearGradient(0, BASE - MAX, 0, BASE + 4);
+    g.addColorStop(0, '#fbfaf7');
+    g.addColorStop(1, '#d8d6d0');
+    ctx.fillStyle = g;
+    ctx.fill();
+  }
+
+  document.querySelectorAll('[data-snow]').forEach(sec => {
+    const cv = document.createElement('canvas');
+    cv.className = 'snow';
+    sec.appendChild(cv);
+    const p = { sec, cv, ctx: cv.getContext('2d'), w: 0, n: 0, depth: null, target: null, drag: false, lastX: null };
+    piles.push(p);
+    cv.addEventListener('pointerdown', e => {
+      p.drag = true; p.lastX = null;
+      cv.setPointerCapture(e.pointerId);
+      brush(p, e);
+    });
+    cv.addEventListener('pointermove', e => { if (p.drag) brush(p, e); });
+    const end = () => { p.drag = false; p.lastX = null; };
+    cv.addEventListener('pointerup', end);
+    cv.addEventListener('pointercancel', end);
+  });
+
+  piles.forEach(layout);
+  let rT;
+  addEventListener('resize', () => {
+    sizeFx();
+    clearTimeout(rT);
+    rT = setTimeout(() => piles.forEach(layout), 150);
+  });
+
+  function spawn() {
+    if (reduce || flakes.length > 70) return;
+    if (Math.random() < 0.3) {
+      flakes.push({
+        x: Math.random() * innerWidth, y: -8, py: -8,
+        vy: 0.5 + Math.random() * 0.9,
+        ph: Math.random() * 6.28,
+        r: 0.9 + Math.random() * 1.5
+      });
+    }
+  }
+
+  let prev = performance.now();
+  function frame(now) {
+    const dt = Math.min(50, now - prev) / 16.67;
+    prev = now;
+    spawn();
+    const rects = piles.map(p => ({ p, r: p.sec.getBoundingClientRect() }));
+    fctx.clearRect(0, 0, innerWidth, innerHeight);
+    flakes = flakes.filter(f => {
+      f.py = f.y;
+      f.y += f.vy * dt;
+      f.ph += 0.02 * dt;
+      f.x += Math.sin(f.ph) * 0.35 * dt;
+      for (const { p, r } of rects) {
+        if (f.py < r.top && f.y >= r.top && f.x >= r.left && f.x <= r.right) {
+          land(p, f.x - r.left);
+          return false;
+        }
+      }
+      if (f.y > innerHeight) return false;
+      fctx.globalAlpha = 0.75;
+      fctx.fillStyle = '#f4f2ee';
+      fctx.beginPath();
+      fctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      fctx.fill();
+      return true;
+    });
+    for (const p of piles) {
+      for (let i = 0; i < p.n; i++) {
+        if (p.depth[i] < p.target[i]) {
+          p.depth[i] = Math.min(p.target[i], p.depth[i] + REGROW * dt);
+        }
+      }
+      draw(p);
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
 </script></body></html>
