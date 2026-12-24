@@ -206,14 +206,17 @@ onhashchange=update;update()
       f.y += f.vy * dt;
       f.ph += 0.02 * dt;
       f.x += Math.sin(f.ph) * 0.35 * dt;
+      let fade = 1;
       for (const { p, r } of rects) {
-        if (f.py < r.top && f.y >= r.top && f.x >= r.left && f.x <= r.right) {
-          land(p, f.x - r.left);
+        const over = f.x >= r.left && f.x <= r.right;
+        if (f.y >= r.top) {
+          if (over && f.py < r.top) land(p, f.x - r.left);
           return false;
         }
+        if (!over) fade = Math.min(1, (r.top - f.y) / 60);
       }
       if (f.y > innerHeight) return false;
-      fctx.globalAlpha = 0.75;
+      fctx.globalAlpha = 0.75 * fade;
       fctx.fillStyle = '#f4f2ee';
       fctx.beginPath();
       fctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
